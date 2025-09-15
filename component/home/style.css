@@ -1,0 +1,53 @@
+.home {
+  height: 92%;
+  width: 100%;
+  display: flex;
+  overflow-y: auto;
+  background-color: rgb(51, 58, 58);
+}
+.content {
+  height: 100%;
+  width: 100%;
+  overflow-y: auto;
+
+  .videoRow {
+    width: 100%;
+    margin-top: 5%;
+    display: flex;
+    gap: 2%; /* ✅ space between videos (better than margin-left) */
+    justify-content: flex-start;
+    padding: 1%; /* optional padding for spacing */
+  }
+
+  .video {
+    flex: 1 1 calc(25% - 2%); /* ✅ 4 per row (25% minus gap) */
+    max-width: calc(25% - 2%);
+    aspect-ratio: 16 / 9; /* ✅ keeps them proportional instead of fixed height */
+    background-color: rgba(244, 243, 245, 0.445);
+    border-radius: 10px;
+    .vidoeCont{
+      height: 100%;
+      width: 100%;
+    }
+    .Profiel{
+      height: 30%;
+      width: 100%;
+      display: flex;
+      
+
+      .profileImg{
+        height: 85%;
+        width: 14%;
+        background-color: blueviolet;
+        border-radius: 50%;
+        margin-top: 1px;
+        margin-left: 5px;
+      }
+      .userName{
+        margin: 5% 5%;
+        color: white;
+      }
+    }
+  }
+}
+

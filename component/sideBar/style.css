@@ -1,0 +1,29 @@
+.sidebar {
+  height: 100%;
+  width: 10%;
+}
+label{
+  height: 10%;
+  width: 5%;
+  background-color: chartreuse;
+  position: fixed;
+  margin-top: 5%;
+  margin-left: 2%;
+  border-radius: 50%;
+}
+.Account{
+    position: fixed;
+    margin-top: 10%;
+    margin-left: 1%;
+
+    .accountBtn{
+        font-size: 20px;
+        border: 0px;
+        background-color: rgba(255, 255, 255, 0);
+        color: white;
+        font-weight: 700;
+        &:hover{
+          color: red;
+        }
+      }
+}

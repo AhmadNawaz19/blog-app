@@ -1,0 +1,37 @@
+.navbar{
+    height: 10%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.315);
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    color: white;
+    border-radius: 10px;
+}
+.navbar .logo{
+    height: 100%;
+    width: 10%;
+    align-content: center;
+    text-align: center;
+}
+.navbar .search{
+   height: 100%;
+   width: 40%;
+   margin-left: 100px;
+   align-content: center;
+
+   input{
+        width: 100%;
+        height: 70%;
+        border-radius: 10px;   
+        text-align: center;     
+   }
+}
+.navbar .menu{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}

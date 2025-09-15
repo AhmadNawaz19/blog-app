@@ -1,0 +1,10 @@
+.upload{
+    height: 8%;
+    width: 100%;
+    background-color: cadetblue;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}

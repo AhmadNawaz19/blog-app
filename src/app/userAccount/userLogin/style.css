@@ -1,0 +1,103 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+.loginMain{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(48, 53, 53);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.signIn{
+    height: 70%;
+    width: 30%;
+    background-color: rgba(255, 255, 255, 0.473);
+    border: 0px;
+    border-radius: 10px;
+    form{
+        display: flex;
+        flex-direction: column;
+        input{
+            width: 70%;
+            margin-left: 15%;
+            margin-top: 10%;
+            height: 45px;
+            border: 0px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        button{
+            width: 70%;
+            height: 45px;
+            border: 0px;
+            border-radius: 10px;
+            margin-left: 15%;
+            margin-top: 10%;
+            font-size: 20px;
+            font-weight: 700;
+            background-color: black;
+            color: white;
+        }
+    }
+    P{
+        margin-left: 15%;
+        margin-top: 6%;
+        button{
+            background-color: rgba(255, 255, 255, 0);
+            border: 0px;
+            font-weight: 800;
+            font-size: 15px;
+            color: red;
+        }
+    }
+}
+.signUp{
+    height: 65%;
+    width: 30%;
+    background-color: rgba(255, 255, 255, 0.473);
+    border: 0px;
+    border-radius: 10px;
+    form{
+        display: flex;
+        flex-direction: column;
+        input{
+            width: 70%;
+            margin-left: 15%;
+            margin-top: 10%;
+            height: 45px;
+            border: 0px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        button{
+            width: 70%;
+            height: 45px;
+            border: 0px;
+            border-radius: 10px;
+            margin-left: 15%;
+            margin-top: 10%;
+            font-size: 20px;
+            font-weight: 700;
+            background-color: black;
+            color: white;
+        }
+    }
+    P{
+        margin-left: 20%;
+        margin-top: 10%;
+        button{
+            background-color: rgba(255, 255, 255, 0);
+            border: 0px;
+            font-weight: 800;
+            font-size: 15px;
+            color: red;
+        }
+    }
+}
