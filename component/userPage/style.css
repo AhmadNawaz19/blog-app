@@ -1,0 +1,42 @@
+
+.main{
+    height: 85%;
+    width: 100%;
+    position: fixed;
+    .profile{
+        height: 70px;
+        width: 70px;
+        background-color: black;
+        border-radius: 50%;
+        margin-top: 40px;
+        img{
+            height: 70px;
+            width: 70px;
+            border-radius: 50%;
+        }
+    }
+    .content{
+        height: 80%;
+        width: 100%;
+        background-color: rgba(16, 29, 29, 0.459);
+        overflow-y:auto;
+        .videoRow{
+            height: 35%;
+            width: 100%;
+            margin-top: 10px;
+            display: flex;
+            .video{
+                height: 100%;
+                width: 20%;
+                border-radius: 10px;
+                margin-left: 50px;
+                border-radius: 10px;
+                video{
+                    height: 100%;
+                    width: 100%;
+                    border-radius: 10px;
+                }
+            }
+        }
+    }
+}

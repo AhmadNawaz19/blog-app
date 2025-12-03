@@ -2,10 +2,10 @@
   height: 100%;
   width: 10%;
 }
-label{
+#proHome{
   height: 10%;
   width: 5%;
-  background-color: chartreuse;
+  background-color: white;
   position: fixed;
   margin-top: 5%;
   margin-left: 2%;
@@ -14,7 +14,7 @@ label{
 .Account{
     position: fixed;
     margin-top: 10%;
-    margin-left: 1%;
+    margin-left: 2.5%;
 
     .accountBtn{
         font-size: 20px;
